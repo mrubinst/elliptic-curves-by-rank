@@ -19,22 +19,23 @@ model, and no curve appears twice.
 | `rank_5.tsv.gz`; added: `rank_5.add_2026-10-24.tsv.gz` | [5](records/rank_5.md) | 436,967 | [16.762465](records/rank_5.md#smallest-conductor) | [24.317973](records/rank_5.md#smallest-naive-height) | [0.083690](records/rank_5.md#smallest-faltings-height) | [16.762465](records/rank_5.md#smallest-absolute-discriminant) |
 | `rank_6.part1.tsv.gz`, `rank_6.part2.tsv.gz`; added: `rank_6.add_2026-10-24.tsv.gz` | [6](records/rank_6.md) | 1,970,114 | [22.369530](records/rank_6.md#smallest-conductor) | [30.376041](records/rank_6.md#smallest-naive-height) | [0.582833](records/rank_6.md#smallest-faltings-height) | [22.643449](records/rank_6.md#smallest-absolute-discriminant) |
 | `rank_7.part1.tsv.gz` .. `rank_7.part4.tsv.gz`; added: `rank_7.add_2026-10-24.part1.tsv.gz`, `rank_7.add_2026-10-24.part2.tsv.gz` | [7](records/rank_7.md) | 4,814,573 | [26.670318](records/rank_7.md#smallest-conductor) | [35.779031](records/rank_7.md#smallest-naive-height) | [1.036540](records/rank_7.md#smallest-faltings-height) | [28.235073](records/rank_7.md#smallest-absolute-discriminant) |
-| `rank_8.part1.tsv.gz` .. `rank_8.part4.tsv.gz`; added: `rank_8.add_2026-10-24.tsv.gz` | [8](records/rank_8.md) | 2,944,515 | [33.151079](records/rank_8.md#smallest-conductor) | [41.826383](records/rank_8.md#smallest-naive-height) | [1.511528](records/rank_8.md#smallest-faltings-height) | [33.644948](records/rank_8.md#smallest-absolute-discriminant) |
-| `rank_9.part1.tsv.gz` .. `rank_9.part5.tsv.gz`; added: `rank_9.add_2026-10-24.tsv.gz` | [9](records/rank_9.md) | 3,304,952 | [38.007861](records/rank_9.md#smallest-conductor) | [47.863736](records/rank_9.md#smallest-naive-height) | [1.982707](records/rank_9.md#smallest-faltings-height) | [39.095558](records/rank_9.md#smallest-absolute-discriminant) |
-| `rank_10.part1.tsv.gz` .. `rank_10.part4.tsv.gz`; added: `rank_10.add_2026-10-24.tsv.gz` | [10](records/rank_10.md) | 1,671,679 | [43.767868](records/rank_10.md#smallest-conductor) | [54.348977](records/rank_10.md#smallest-naive-height) | [2.510505](records/rank_10.md#smallest-faltings-height) | [45.376023](records/rank_10.md#smallest-absolute-discriminant) |
-| `rank_11.part1.tsv.gz` .. `rank_11.part6.tsv.gz`; added: `rank_11.add_2026-10-24.tsv.gz` | [11](records/rank_11.md) | 2,300,641 | [51.246420](records/rank_11.md#smallest-conductor) | [61.185893](records/rank_11.md#smallest-naive-height) | [3.041194](records/rank_11.md#smallest-faltings-height) | [51.246420](records/rank_11.md#smallest-absolute-discriminant) |
-| `rank_12.part1.tsv.gz`, `rank_12.part2.tsv.gz`; added: `rank_12.add_2026-10-24.tsv.gz` | [12](records/rank_12.md) | 777,571 | [57.764522](records/rank_12.md#smallest-conductor) | [68.672711](records/rank_12.md#smallest-naive-height) | [3.722319](records/rank_12.md#smallest-faltings-height) | [59.188359](records/rank_12.md#smallest-absolute-discriminant) |
-| `rank_13.tsv.gz`; added: `rank_13.add_2026-10-24.tsv.gz` | [13](records/rank_13.md) | 88,063 | [64.738469](records/rank_13.md#smallest-conductor) | [75.137429](records/rank_13.md#smallest-naive-height) | [4.245237](records/rank_13.md#smallest-faltings-height) | [65.837081](records/rank_13.md#smallest-absolute-discriminant) |
-| `rank_14.tsv.gz`; added: `rank_14.add_2026-10-24.tsv.gz` | [14](records/rank_14.md) | 3,809 | [72.303161](records/rank_14.md#smallest-conductor) | [82.371945](records/rank_14.md#smallest-naive-height) | [4.863211](records/rank_14.md#smallest-faltings-height) | [73.720054](records/rank_14.md#smallest-absolute-discriminant) |
-| `rank_15.tsv.gz`; added: `rank_15.add_2026-10-24.tsv.gz` | [15](records/rank_15.md) | 27 | [81.565498](records/rank_15.md#smallest-conductor) | [92.182205](records/rank_15.md#smallest-naive-height) | [5.637976](records/rank_15.md#smallest-faltings-height) | [82.746402](records/rank_15.md#smallest-absolute-discriminant) |
+| `rank_8.part1.tsv.gz` .. `rank_8.part4.tsv.gz`; added: `rank_8.add_2026-10-24.tsv.gz`, `rank_8.add_2026-12-08.tsv.gz` | [8](records/rank_8.md) | 2,944,516 | [33.151079](records/rank_8.md#smallest-conductor) | [41.826383](records/rank_8.md#smallest-naive-height) | [1.511528](records/rank_8.md#smallest-faltings-height) | [33.644948](records/rank_8.md#smallest-absolute-discriminant) |
+| `rank_9.part1.tsv.gz` .. `rank_9.part5.tsv.gz`; added: `rank_9.add_2026-10-24.tsv.gz`, `rank_9.add_2026-12-08.tsv.gz` | [9](records/rank_9.md) | 3,318,038 | [38.007861](records/rank_9.md#smallest-conductor) | [47.863736](records/rank_9.md#smallest-naive-height) | [1.982707](records/rank_9.md#smallest-faltings-height) | [39.095558](records/rank_9.md#smallest-absolute-discriminant) |
+| `rank_10.part1.tsv.gz` .. `rank_10.part4.tsv.gz`; added: `rank_10.add_2026-10-24.tsv.gz`, `rank_10.add_2026-12-08.tsv.gz` | [10](records/rank_10.md) | 1,851,254 | [43.767868](records/rank_10.md#smallest-conductor) | [54.348977](records/rank_10.md#smallest-naive-height) | [2.510505](records/rank_10.md#smallest-faltings-height) | [45.376023](records/rank_10.md#smallest-absolute-discriminant) |
+| `rank_11.part1.tsv.gz` .. `rank_11.part6.tsv.gz`; added: `rank_11.add_2026-10-24.tsv.gz`, `rank_11.add_2026-12-08.tsv.gz` | [11](records/rank_11.md) | 2,540,081 | [51.246420](records/rank_11.md#smallest-conductor) | [61.185893](records/rank_11.md#smallest-naive-height) | [3.041194](records/rank_11.md#smallest-faltings-height) | [51.246420](records/rank_11.md#smallest-absolute-discriminant) |
+| `rank_12.part1.tsv.gz`, `rank_12.part2.tsv.gz`; added: `rank_12.add_2026-10-24.tsv.gz`, `rank_12.add_2026-12-08.tsv.gz` | [12](records/rank_12.md) | 875,196 | [57.764522](records/rank_12.md#smallest-conductor) | [68.672711](records/rank_12.md#smallest-naive-height) | [3.722319](records/rank_12.md#smallest-faltings-height) | [59.188359](records/rank_12.md#smallest-absolute-discriminant) |
+| `rank_13.tsv.gz`; added: `rank_13.add_2026-10-24.tsv.gz`, `rank_13.add_2026-12-08.tsv.gz` | [13](records/rank_13.md) | 98,815 | [64.738469](records/rank_13.md#smallest-conductor) | [75.137429](records/rank_13.md#smallest-naive-height) | [4.245237](records/rank_13.md#smallest-faltings-height) | [65.837081](records/rank_13.md#smallest-absolute-discriminant) |
+| `rank_14.tsv.gz`; added: `rank_14.add_2026-10-24.tsv.gz`, `rank_14.add_2026-12-08.tsv.gz` | [14](records/rank_14.md) | 4,022 | [72.303161](records/rank_14.md#smallest-conductor) | [82.371945](records/rank_14.md#smallest-naive-height) | [4.863211](records/rank_14.md#smallest-faltings-height) | [73.720054](records/rank_14.md#smallest-absolute-discriminant) |
+| `rank_15.tsv.gz`; added: `rank_15.add_2026-10-24.tsv.gz`, `rank_15.add_2026-12-08.tsv.gz` | [15](records/rank_15.md) | 30 | [81.565498](records/rank_15.md#smallest-conductor) | [92.182205](records/rank_15.md#smallest-naive-height) | [5.637976](records/rank_15.md#smallest-faltings-height) | [82.746402](records/rank_15.md#smallest-absolute-discriminant) |
 
-18,895,316 curves in total.
+19,436,011 curves in total.
 
 The files of 2026-09-29 are unchanged. Curves proven since then are in the files whose names contain
 `add_2026-10-24`, with the same columns and the same sort order; for each rank, torsion group or family
 group, the collection is the union of the original files and the added ones. Further curves were added on
-2026-11-19 to the last two sections below, in files whose names contain `add_2026-11-19`. No curve
-appears twice across all of these files.
+2026-11-19 to the last two sections below, in files whose names contain `add_2026-11-19`, and on
+2026-12-08 to ranks 8 to 15 above and to the last section below, in files whose names contain
+`add_2026-12-08`. No curve appears twice across all of these files.
 
 Every figure in the table links to the ten smallest curves of that rank in that
 category, with their a-invariants, exact conductors and full generators, under
@@ -146,22 +147,23 @@ These curves are kept separate from the `rank_r` files. There is one file per ra
 `rank_r` files, sorted by conductor. Every curve has proven rank, trivial torsion, and is given by its global
 minimal model with generators verified as everywhere in this repository.
 
-The files of 2026-10-31 are unchanged. Curves added on 2026-11-19 are in the files whose names contain
-`add_2026-11-19`, with the same columns and the same sort order; for each rank the collection is the union of
-the original files and the added ones. The list is still being extended and will be updated.
+The files of 2026-10-31 are unchanged. Curves added on 2026-11-19 and on 2026-12-08 are in the files whose
+names contain `add_2026-11-19` and `add_2026-12-08`, with the same columns and the same sort order; for each rank
+the collection is the union of the original files and the added ones. The list is still being extended and will
+be updated.
 64 of these curves also appear in the `rank_r` files.
 
 | file | rank | curves | smallest log N | smallest naive height | smallest log abs(disc) |
 |---|---:|---:|---:|---:|---:|
-| `mestre/mestre_rank_13.tsv.gz`; added: `mestre/mestre_rank_13.add_2026-11-19.part1.tsv.gz` .. `mestre/mestre_rank_13.add_2026-11-19.part6.tsv.gz` | [13](records/mestre.md#rank-13) | 1,615,404 | [65.920209](records/mestre.md#rank-13) | 78.761585 | 68.447910 |
-| `mestre/mestre_rank_14.tsv.gz`; added: `mestre/mestre_rank_14.add_2026-11-19.part1.tsv.gz` .. `mestre/mestre_rank_14.add_2026-11-19.part6.tsv.gz` | [14](records/mestre.md#rank-14) | 1,477,476 | [74.123165](records/mestre.md#rank-14) | 87.716173 | 79.204705 |
-| `mestre/mestre_rank_15.tsv.gz`; added: `mestre/mestre_rank_15.add_2026-11-19.part1.tsv.gz` .. `mestre/mestre_rank_15.add_2026-11-19.part3.tsv.gz` | [15](records/mestre.md#rank-15) | 704,138 | [81.761096](records/mestre.md#rank-15) | 98.050928 | 87.589944 |
-| `mestre/mestre_rank_16.tsv.gz`; added: `mestre/mestre_rank_16.add_2026-11-19.tsv.gz` | [16](records/mestre.md#rank-16) | 142,254 | [90.067823](records/mestre.md#rank-16) | 108.812563 | 99.031223 |
-| `mestre/mestre_rank_17.tsv.gz`; added: `mestre/mestre_rank_17.add_2026-11-19.tsv.gz` | [17](records/mestre.md#rank-17) | 7,994 | [102.874779](records/mestre.md#rank-17) | 118.988062 | 110.230898 |
-| `mestre/mestre_rank_18.tsv.gz`; added: `mestre/mestre_rank_18.add_2026-11-19.tsv.gz` | [18](records/mestre.md#rank-18) | 37 | [113.074489](records/mestre.md#rank-18) | 132.023508 | 123.661273 |
+| `mestre/mestre_rank_13.tsv.gz`; added: `mestre/mestre_rank_13.add_2026-11-19.part1.tsv.gz` .. `mestre/mestre_rank_13.add_2026-11-19.part6.tsv.gz`, `mestre/mestre_rank_13.add_2026-12-08.tsv.gz` | [13](records/mestre.md#rank-13) | 1,695,643 | [65.920209](records/mestre.md#rank-13) | 78.761585 | 68.447910 |
+| `mestre/mestre_rank_14.tsv.gz`; added: `mestre/mestre_rank_14.add_2026-11-19.part1.tsv.gz` .. `mestre/mestre_rank_14.add_2026-11-19.part6.tsv.gz`, `mestre/mestre_rank_14.add_2026-12-08.tsv.gz` | [14](records/mestre.md#rank-14) | 1,558,933 | [74.123165](records/mestre.md#rank-14) | 87.716173 | 79.204705 |
+| `mestre/mestre_rank_15.tsv.gz`; added: `mestre/mestre_rank_15.add_2026-11-19.part1.tsv.gz` .. `mestre/mestre_rank_15.add_2026-11-19.part3.tsv.gz`, `mestre/mestre_rank_15.add_2026-12-08.tsv.gz` | [15](records/mestre.md#rank-15) | 747,293 | [81.761096](records/mestre.md#rank-15) | 98.050928 | 87.589944 |
+| `mestre/mestre_rank_16.tsv.gz`; added: `mestre/mestre_rank_16.add_2026-11-19.tsv.gz`, `mestre/mestre_rank_16.add_2026-12-08.tsv.gz` | [16](records/mestre.md#rank-16) | 152,447 | [90.067823](records/mestre.md#rank-16) | 108.812563 | 99.031223 |
+| `mestre/mestre_rank_17.tsv.gz`; added: `mestre/mestre_rank_17.add_2026-11-19.tsv.gz`, `mestre/mestre_rank_17.add_2026-12-08.tsv.gz` | [17](records/mestre.md#rank-17) | 8,598 | [100.207349](records/mestre.md#rank-17) | 118.988062 | 110.230898 |
+| `mestre/mestre_rank_18.tsv.gz`; added: `mestre/mestre_rank_18.add_2026-11-19.tsv.gz`, `mestre/mestre_rank_18.add_2026-12-08.tsv.gz` | [18](records/mestre.md#rank-18) | 41 | [107.819990](records/mestre.md#rank-18) | 132.023508 | 123.661273 |
 | `mestre/mestre_rank_19.tsv.gz`; added: `mestre/mestre_rank_19.add_2026-11-19.tsv.gz` | [19](records/mestre.md#rank-19) | 4 | [124.678458](records/mestre.md#rank-19) | 163.859885 | 149.550411 |
 
-3,947,307 curves in total.
+4,162,959 curves in total.
 
 ## Also here
 
