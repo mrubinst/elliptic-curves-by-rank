@@ -6,7 +6,8 @@ Separate sections hold curves by torsion subgroup, curves from parametrized
 families (up to rank 21), and curves from Mestre's ten-point construction
 (ranks 13 to 19).
 
-Every curve here has **proven** rank. For each one the listed generators are
+Every curve here has **proven** rank, except in the separate directory
+[`conditional/`](conditional/) described in its own section below. For each one the listed generators are
 verified to lie on the curve and to be independent, which gives the rank as a
 lower bound, and a 2-descent upper bound matches it. Every model is the minimal
 model, and no curve appears twice.
@@ -164,6 +165,38 @@ be updated.
 | `mestre/mestre_rank_19.tsv.gz`; added: `mestre/mestre_rank_19.add_2026-11-19.tsv.gz` | [19](records/mestre.md#rank-19) | 4 | [124.678458](records/mestre.md#rank-19) | 163.859885 | 149.550411 |
 
 4,162,959 curves in total.
+
+## Curves of conditional or partly determined rank
+
+Every curve in the sections above has proven rank. The directory [`conditional/`](conditional/) holds two further
+lists whose ranks are not fully proven, kept apart from all the other files. Every curve is given by its global
+minimal model with its conductor, has trivial torsion, and carries generators that are verified to lie on the curve
+and to be independent (the height matrix is nonsingular), so the number of generators is always an unconditional
+lower bound for the rank. Both files are sorted by rank and then by conductor.
+
+- `conditional/conditional_rank_grh.tsv.gz` (191 curves): curves of rank 20 to 31 obtained by specializing
+  parametrized families, whose upper bound for the rank assumes the Generalized Riemann Hypothesis. Column
+  `rank_upper_GRH` is that bound and `status` is `exact_under_GRH` when it equals the number of generators
+  (`rank_low`), so that the rank is exactly `rank_low` if GRH holds (186 curves), and `GRH_interval` when it
+  does not (5 curves).
+- `conditional/ten_point_lower_bound.tsv.gz` (15,003 curves): curves from the ten-point construction of the
+  previous section with 13 to 21 independent points, for which the rank is not determined: the rank is at least
+  `rank_low`, and `rank_upper` is a proven upper bound where one is known (`NA` otherwise).
+
+| column | meaning |
+|---|---|
+| `rank_low` | number of independent generators listed (proven lower bound for the rank) |
+| `rank_upper_GRH` | upper bound for the rank, assuming GRH (first file only) |
+| `rank_upper` | proven upper bound for the rank, or `NA` (second file only) |
+| `status` | `exact_under_GRH` or `GRH_interval` (first file only) |
+| `conductor` | the conductor N, exact integer |
+| `log_N` | log N |
+| `naive_h` | naive height, log max(abs(c4)^3, c6^2) |
+| `a_invs` | `[a1,a2,a3,a4,a6]` of the minimal model |
+| `generators` | the independent points, in the coordinates of the listed model |
+| `conductor_note` | `exact`, or `assumes_cofactor_squarefree`: the minimal discriminant has a large composite factor that was not factored, and the conductor given is exact if that factor is squarefree (first file only) |
+
+None of these curves appears in the files above.
 
 ## Also here
 
